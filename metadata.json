@@ -1,0 +1,8 @@
+{
+  "name": "Verve Audio",
+  "description": "Ad-free high-quality music streaming, instant search, favorites, playlists, and an offline MP3 vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

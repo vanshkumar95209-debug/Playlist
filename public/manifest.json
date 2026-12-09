@@ -1,0 +1,9 @@
+{
+  "name": "Verve Audio",
+  "short_name": "Verve",
+  "description": "Ad-free MP3 music streaming and offline playback",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0C0D10",
+  "theme_color": "#0C0D10"
+}
